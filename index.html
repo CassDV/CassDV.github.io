@@ -1,9 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Project Showcase</title>
+
     <style>
         body {
             font-family: 'Helvetica Neue', sans-serif;
@@ -12,6 +15,7 @@
             background-color: #e6e0d8;
             color: #333;
         }
+
         header {
             background-color: #c6b69e;
             color: white;
@@ -20,6 +24,7 @@
             text-align: center;
             font-weight: bold;
         }
+
         .container {
             width: 80%;
             margin: 40px auto;
@@ -28,6 +33,7 @@
             border-radius: 10px;
             box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
         }
+
         .project {
             margin: 20px 0;
             padding: 20px;
@@ -36,12 +42,25 @@
             box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
             transition: transform 0.2s;
         }
+
         .project:hover {
             transform: scale(1.02);
         }
+
         .project h2 {
             color: #e6e0d8;
         }
+
+        .project iframe {
+            display: block;
+            width: 100%;
+            max-width: 560px;
+            aspect-ratio: 16 / 9;
+            height: auto;
+            border: 0;
+            margin: auto;
+        }
+
         .footer {
             text-align: center;
             padding: 20px;
@@ -51,51 +70,81 @@
         }
     </style>
 </head>
+
 <body>
-     <div class="container">
+
+    <header>Cass's Digital Portfolio</header>
+
+    <!-- YouTube Video -->
+    <div class="container">
         <div class="project">
-      <iframe width="560" height="315" 
-          src="https://www.youtube.com/embed/7RG3GruCRuE?si=ll6zHjBySeTT14ai" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-          </iframe>
+            <iframe
+                src="https://www.youtube.com/embed/7RG3GruCRuE?si=ll6zHjBySeTT14ai"
+                title="YouTube video player"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
     </div>
 
-         <!--
-        <div class="project">
-            <h2>PHY131 Projects <a href="Introindex.html" target="_blank">See Here</a></h2>
-            <p>Mini projects from a intro coding class.</p>
-        </div>
-         -->
-    </div>
-    <header> Cass's Digital Portfolio</header> 
-     <div class="container">
-        <div class="project">
-        <h2>View my CV: <a href="CV.html" target="_blank">See Here</a></h2>
-     </div>
-        <div class="project">
-        <h2>My Posters: <a href="posters.html" target="_blank">See Here</a></h2>
-     </div>
-        <div class="project">
-        <h2>View my Goldwater nomminee paper: <a href="goldwater.html" target="_blank">See Here</a></h2>
-     </div>
-        <div class="project">
-        <h2>View my presentations: <a href="present.html" target="_blank">See Here</a></h2>
-    </div>
-        <div class="project">
-        <h2>View my Statement of Purpose: <a href="SP.html" target="_blank">See Here</a></h2>
-     </div>
-    <div class="footer">Cass D.V.</div>
+    <div class="container">
 
-         <header>Coursework Coding Projects Cass D.V.</header> 
-    
-        </div>
-     <div class="container">
-         <div class="project">
-            <h2>PHY231 Final: <a href="231final.html" target="_blank">See Here</a></h2>
-            <p>A analysis of Organotypic Brain Slice Spiking Data.</p>
-        </div>
         <div class="project">
-            <h2>PHY231 Projects: <a href="231index.html" target="_blank">See Here</a></h2>
+            <h2>View my CV:
+                <a href="CV.html" target="_blank" rel="noopener noreferrer">See Here</a>
+            </h2>
+        </div>
+
+        <div class="project">
+            <h2>My Posters:
+                <a href="posters.html" target="_blank" rel="noopener noreferrer">See Here</a>
+            </h2>
+        </div>
+
+        <div class="project">
+            <h2>View my Goldwater nominee paper:
+                <a href="goldwater.html" target="_blank" rel="noopener noreferrer">See Here</a>
+            </h2>
+        </div>
+
+        <div class="project">
+            <h2>View my presentations:
+                <a href="present.html" target="_blank" rel="noopener noreferrer">See Here</a>
+            </h2>
+        </div>
+
+        <div class="project">
+            <h2>View my Statement of Purpose:
+                <a href="SP.html" target="_blank" rel="noopener noreferrer">See Here</a>
+            </h2>
+        </div>
+
+    </div>
+
+
+    <header>Coursework Coding Projects Cass D.V.</header>
+
+    <div class="container">
+
+        <div class="project">
+            <h2>PHY231 Final:
+                <a href="231final.html" target="_blank" rel="noopener noreferrer">See Here</a>
+            </h2>
+            <p>An analysis of Organotypic Brain Slice Spiking Data.</p>
+        </div>
+
+        <div class="project">
+            <h2>PHY231 Projects:
+                <a href="231index.html" target="_blank" rel="noopener noreferrer">See Here</a>
+            </h2>
             <p>Coding projects from data science class.</p>
         </div>
-         </body>
+
+    </div>
+
+
+    <div class="footer">Cass D.V.</div>
+
+</body>
 </html>
