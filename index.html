@@ -68,6 +68,32 @@
             color: white;
             margin-top: 40px;
         }
+        /* About Me section */
+.about {
+    display: flex;          /* puts photo and text side by side */
+    align-items: center;    /* lines them up vertically */
+    gap: 20px;              /* space between photo and text */
+    flex-wrap: wrap;        /* stacks them on small phone screens */
+}
+
+.headshot {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;     /* makes the photo a circle */
+    object-fit: cover;      /* crops the photo neatly instead of squishing it */
+}
+
+.about details {
+    flex: 1;
+    min-width: 250px;
+    color: #e6e0d8;
+}
+
+.about summary {
+    cursor: pointer;        /* shows the hand cursor on hover */
+    font-size: 20px;
+    font-weight: bold;
+}
     </style>
 </head>
 
